@@ -5,7 +5,7 @@
     "picture": "https://github.com/huntervt.png",
     "email": "hvt7@hawaii.edu",
     "website": "https://HunterVT.github.io",
-    "summary": "I am studying for a B.S. in Computer Science - Data Science, and M.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaii. I expect to graduate with my B.S in Spring, 2026, and my M.S. in Spring, 2027.",
+    "summary": "I have a B.S. in Computer Science - Data Science, and am currently studying for M.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaii. I expect to graduate with my M.S. in Spring, 2027.",
     "location": { "address": "", "postalCode": "96797", "city": "Waipahu", "countryCode": "USA", "region": "Hawaii" },
     "profiles": [
       { "network": "github", "username": "HunterVT", "url": "http://github.com/HunterVT" },
@@ -25,12 +25,24 @@
     }
   ],
   "education": [
+      {
+      "institution": "University of Hawaii at Manoa, Honolulu, HI",
+      "area": "Computer Science (expected Spring, 2027)",
+      "studyType": "M.S.",
+      "startDate": "2026-08-23",
+      "endDate": "Present",
+      "courses": [
+        "ICS 622 - Network Science (Upcoming)",
+        "ICS 691G - Special Topics (NLP & LLM) (Upcoming)",
+        "ICS 644 - Advanced Security Science of Machine Learning and Natural Language Processing (Upcoming)"
+      ]
+    },
     {
       "institution": "University of Hawaii at Manoa, Honolulu, HI",
-      "area": "Computer Science - Data Science, Minor in Mathematics (expected Spring, 2026)",
+      "area": "Computer Science - Data Science, Minor in Mathematics",
       "studyType": "B.S.",
       "startDate": "2023-08-21",
-      "endDate": "Present",
+      "endDate": "2026-05-16",
       "courses": [
         "ICS 235 - Machine Learning Methods",
         "ICS 355 - Security & Trust I",
@@ -44,12 +56,16 @@
         "ICS 483 - Computer Vision",
         "ICS 434 - Data Science Fundamentals",
         "ICS 435 - Machine Learning Fundamentals",
-        "ICS 484 - Data Visualization (In-Progress)",
-        "ICS 438 - Big Data Analytics (In-Progress)",
+        "ICS 484 - Data Visualization ",
+        "ICS 438 - Big Data Analytics",
+        "ICS 425 - Computer Security and Ethics",
+        "ICS 621 - Analysis of Algorithms",
+        "ICS 643 - Advanced Parallel Algorithms",
         "MATH 307 - Linear Algebra & Differential Equations",
         "MATH 372 - Elementary Probability & Statistics",
         "MATH 321 - Introduction to Advanced Mathematics",
-        "MATH 471 - Probability (In-Progress)"
+        "MATH 471 - Probability",
+        "MATH 472 - Statistical Inference"
       ]
     },
     {
@@ -70,18 +86,12 @@
   ],
   "work": [
     {
-      "company": "LaunchDetect",
-      "position": "Machine Learning Intern",
+      "company": "Aulani, A Disney Resort & Spa",
+      "position": "Information Technology Intern",
       "website": "https://www.launchdetect.com/",
-      "startDate": "2025-9",
+      "startDate": "2026-6",
       "endDate": "Present",
-      "summary": "Using machine learning and GIS techniques for space domain awareness",
-      "highlights": [
-        "Develop and train machine learning models for use in space launch rocket detections",
-        "Validate and improve existing models in different use-cases and parameter tuning",
-        "Collect and preprocess geospatial datasets (imagery, vector data, annotations)",
-        "Assist in developing ground-truth labels using reference data sources"
-      ]
+      "summary": "Facilitating the updating enterprise level entertainment systems"
     },
     {
       "company": "Secure Technology Hawaii Inc.",
