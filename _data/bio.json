@@ -21,7 +21,7 @@
   "skills": [
     {
       "name": "Languages and Frameworks",
-      "keywords": [ "C", "C++", "Java", "Python", "JavaScript", "HTML/CSS", "SQL", "R"]
+      "keywords": [ "C", "C++", "Java", "Python", "JavaScript", "HTML/CSS", "SQL", "R", "WRENCH"]
     }
   ],
   "education": [
@@ -32,9 +32,12 @@
       "startDate": "2026-08-23",
       "endDate": "Present",
       "courses": [
-        "ICS 622 - Network Science (Upcoming)",
-        "ICS 691G - Special Topics (NLP & LLM) (Upcoming)",
-        "ICS 691C - Special Topics (Generative AI Models) (Upcoming)"
+        "ICS 664 - Advanced Human-Computer Interaction (Upcoming)",
+        "ICS 668 - Social Informatics (Upcoming)",
+        "ICS 682 - Numerical Computation (Upcoming)",
+        "ICS 622 - Network Science",
+        "ICS 691G - Special Topics (Computational Genomics)",
+        "ICS 691C - Special Topics (Generative AI Models)"
       ]
     },
     {
@@ -85,13 +88,34 @@
     }
   ],
   "work": [
+        {
+      "company": "University of Hawaii at Manoa - DisCo Research Group",
+      "position": "Graduate Research Assistant",
+      "website": "https://www.ics.hawaii.edu/",
+      "startDate": "2026-8",
+      "endDate": "Present",
+      "summary": "Researching Simulation of Serverless Computing Architectures",
+      "highlights":[
+        "Developing simulation tools to research the performance of serverless computing architectures using the WRENCH Simulation Framework for Cyberinfrastructure Systems",
+        "Calibrating simulation models to better match real-world serverless platform behaviors while collaborating with international research partners",
+        "Collection of ground-truth data using open-source serverless tools for use in calibration"
+      ]
+    },
+    
     {
       "company": "Aulani, A Disney Resort & Spa",
       "position": "Information Technology Intern",
       "website": "https://www.disneyaulani.com",
       "startDate": "2026-6",
-      "endDate": "Present",
-      "summary": "Facilitating the updating enterprise level entertainment systems"
+      "endDate": "2026-8",
+      "summary": "Facilitating the updating enterprise level entertainment systems",
+      "highlights":[
+        "Executed a massive network overhaul across 1,000+ resort rooms in under 3 months, working within an 8-person team to complete the project ahead of schedule",
+        "Installed and validated enterprise hardware (HP Aruba WAPs, ONTs, STBs), averaging 8-10 daily room deployments within strict 3-hour windows to minimize guest disruption",
+        "Partnered cross-functionally with IT, Engineering, Housekeeping, and Front Desk to maintain seamless operations during the large-scale IT refresh",
+        "Troubleshot fiber-optic networks and VoIP phones, and gained hands-on exposure to Cisco switch configurations and VoIP under the mentorship of Capgemini engineers and Aulani IT staff",
+        "Attended whiteboard sessions led by Capgemini network engineers covering network fundamentals and hardware"
+      ]
     },
     {
       "company": "Secure Technology Hawaii Inc.",
@@ -101,9 +125,9 @@
       "endDate": "Present",
       "summary": "Part-time intern performing various tasks.",
       "highlights": [
-        "Secure decommissioning of network and computer systems following regulated company standards",
-        "Testing and reconstitution of computer servers",
-        "Research AI tools regarding security risks and how to leverage them for business needs"
+        "Executing secure decommissioning of network and IT infrastructure in strict compliance with customer and corporate security standards",
+        "Testing, reconfiguring, and restoring enterprise server systems to maintain operational continuity, minimize downtime, and reduce operational spending",
+        "Evaluating emerging AI tools to identify security risks and productivity benefits, formulating strategic recommendations for enterprise integration"
       ]
     },
     {
@@ -121,9 +145,9 @@
       "endDate": "2025-07",
       "summary": "High Performance Computing (HPC) Tools, Techniques, and Research across the Physical Sciences",
       "highlights": [
-        "Computational biology research utilizing high-performance computing techniques and resources",
-        "Building and simulating a small computing cluster using multiple Raspberry Pis",
-        "Simulating protein binder design using deep learning diffusion models"
+        "Engineered a prototype AI-driven pipeline for protein design using deep learning models RFdiffusion, ProteinMPNN, and AlphaFold",
+        "Conducted molecular dynamics simulations using GROMACS and CHARMM Force Fields to analyze binder behavior in physiological environments",
+        "Evaluated dynamic binder stability by calculating RMSD metrics and visualizing structural displacement over time using VMD"
       ]
     },
     {
