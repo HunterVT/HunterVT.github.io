@@ -7,9 +7,7 @@ date: 2026-12-19
 published: true
 labels:
   - Python
-  - Pytorch
-  - Machine Learning
-  - CVAE
+  - R/igraph
 summary: "Construction and exploration of two social powerlifting networks."
 ---
 
