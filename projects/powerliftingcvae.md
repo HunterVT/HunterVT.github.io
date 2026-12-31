@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/reu-protein.png
+image: img/openpl.png
 title: "Probabilistic Prediction of Powerlifting Performance Using Conditional Variational Autoencoders"
 date: 2026-12-18
 published: true

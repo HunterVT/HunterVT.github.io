@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/reu-protein.png
+image: img/netscipl.png
 title: "Network Science of Powerlifting"
 date: 2026-12-19
 published: true
@@ -10,7 +10,7 @@ labels:
   - Pytorch
   - Machine Learning
   - CVAE
-summary: "Construction and exploration of two social powerlifting networks"
+summary: "Construction and exploration of two social powerlifting networks."
 ---
 
 <style>
