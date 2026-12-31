@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/cpg.svg
+image: img/cpg.png
 title: "Benchmarking Viterbi Decoding for CpG Island Detection "
 date: 2026-12-18
 published: true
