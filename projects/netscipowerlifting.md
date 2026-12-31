@@ -212,7 +212,7 @@ lifter_meet_network <- graph_from_data_frame(meet_edges, directed=FALSE, vertice
 summary(lifter_meet_network)
 ```
 
-    IGRAPH 6e77c7f UN-B 457466 1108946 -- 
+    IGRAPH 86b45eb UN-B 457466 1108946 -- 
     + attr: name (v/c), Name (v/c), Sex (v/c), type (v/c), Federation
     | (v/c), ParentFederation (v/c), Date (v/c), MeetCountry (v/c),
     | MeetState (v/c), MeetTown (v/c), Age (e/n), AgeClass (e/c),
@@ -230,7 +230,7 @@ lifter_fed_network <- graph_from_data_frame(federation_edges, directed=FALSE, ve
 summary(lifter_fed_network)
 ```
 
-    IGRAPH 718d720 UNWB 429022 543827 -- 
+    IGRAPH 89b247c UNWB 429022 543827 -- 
     + attr: name (v/c), Name (v/c), Sex (v/c), type (v/c), ParentFederation
     | (v/c), weight (e/n)
 
@@ -276,7 +276,7 @@ verify we do not have any N/A values in the `type` attribute.
 summary(lifter_meet_network)
 ```
 
-    IGRAPH 6e77c7f UN-B 457466 1108946 -- 
+    IGRAPH 86b45eb UN-B 457466 1108946 -- 
     + attr: name (v/c), Name (v/c), Sex (v/c), type (v/l), Federation
     | (v/c), ParentFederation (v/c), Date (v/c), MeetCountry (v/c),
     | MeetState (v/c), MeetTown (v/c), Age (e/n), AgeClass (e/c),
@@ -297,7 +297,7 @@ paste("Sum of any N/A values for the lifter-meet network type:", sum(is.na(V(lif
 summary(lifter_fed_network)
 ```
 
-    IGRAPH 718d720 UNWB 429022 543827 -- 
+    IGRAPH 89b247c UNWB 429022 543827 -- 
     + attr: name (v/c), Name (v/c), Sex (v/c), type (v/l), ParentFederation
     | (v/c), weight (e/n)
 
@@ -361,7 +361,7 @@ top_10_lifters_meet <- top_n_vertices(lifter_meet_network, degree(lifter_meet_ne
 top_10_lifters_meet
 ```
 
-    + 10/457466 vertices, named, from 6e77c7f:
+    + 10/457466 vertices, named, from 86b45eb:
      [1] 25653  247975 227931 227833 25035  73237  204980 74342  246765 227851
 
 ``` r
@@ -463,7 +463,7 @@ plot(degree_domain(lifter_meet_network, mode="all"), nonzero_degree_distribution
     Warning in xy.coords(x, y, xlabel, ylabel, log): 1 x value <= 0 omitted from
     logarithmic plot
 
-![](NetSciPowerlifting---Copy_files/figure-gfm/unnamed-chunk-13-1.png)<!-- -->
+![](NetSciPowerlifting---Copy_files/figure-gfm/unnamed-chunk-13-1.png)
 **Discussion:** This is what we would expect given our above metrics.
 The distribution is skewed to the right, with many nodes being of low
 degree. This is synonymous with our table, most lifters compete in few
@@ -497,7 +497,7 @@ top_10_lifters_fed <- top_n_vertices(lifter_fed_network, degree(lifter_fed_netwo
 top_10_lifters_fed
 ```
 
-    + 10/429022 vertices, named, from 718d720:
+    + 10/429022 vertices, named, from 89b247c:
      [1] 78883 21388 25036 26102 73736 74342 89247 5347  43737 48282
 
 ``` r
@@ -636,7 +636,7 @@ plot(degree_domain(lifter_fed_network, mode="all"), nonzero_degree_distribution(
     Warning in xy.coords(x, y, xlabel, ylabel, log): 1 x value <= 0 omitted from
     logarithmic plot
 
-![](NetSciPowerlifting---Copy_files/figure-gfm/unnamed-chunk-18-1.png)<!-- -->
+![](NetSciPowerlifting---Copy_files/figure-gfm/unnamed-chunk-18-1.png)
 **Discussion:** The lifter-federation network is also heavily skewed to
 the right. We see a steep decline from nodes having a degree of 1 to 10.
 Nodes with 1 degree are prevalent in our networks, again indicating that
@@ -1600,144 +1600,71 @@ investigating the broader powerlifting community.
 
 ### References
 
-<div id="refs" class="references csl-bib-body hanging-indent"
-data-entry-spacing="0" data-line-spacing="2">
-
-<div id="ref-blondel2008" class="csl-entry">
-
 Blondel, V. D., Guillaume, J.-L., Lambiotte, R., & Lefebvre, E. (2008).
 Fast unfolding of communities in large networks. *Journal of Statistical
 Mechanics: Theory and Experiment*, *2008*(10), P10008.
 <https://doi.org/10.1088/1742-5468/2008/10/P10008>
-
-</div>
-
-<div id="ref-buldu2019" class="csl-entry">
 
 Buldú, J. M., Busquets, J., Echegoyen, I., & Seirul.lo, F. (2019).
 Defining a historic football team: Using network science to analyze
 guardiola’s F.C. Barcelona. *Scientific Reports*, *9*, 13602.
 <https://doi.org/10.1038/s41598-019-49969-2>
 
-</div>
-
-<div id="ref-cappella2024" class="csl-entry">
-
 Cappella, A. (2024). *Analisi delle reti di partecipazione competitiva
 nel Powerlifting italiano: Un’applicazione al dataset OpenPowerlifting*
 \[Master’s thesis, University of Padua\].
 <https://thesis.unipd.it/handle/20.500.12608/77755>
 
-</div>
-
-<div id="ref-csardi2006" class="csl-entry">
-
-Csárdi, G., & Nepusz, T. (2006). The <span class="nocase">igraph</span>
-software package for complex network research. *InterJournal*, *Complex
-Systems*, 1695. <https://igraph.org>
-
-</div>
-
-<div id="ref-durso2025" class="csl-entry">
+Csárdi, G., & Nepusz, T. (2006). The igraph software package for complex
+network research. *InterJournal*, *Complex Systems*, 1695.
+<https://igraph.org>
 
 D’Urso, P., De Giovanni, L., Federico, L., & Vitale, V. (2025). Network
 and attribute-based clustering of tennis players and tournaments.
 *Computational Statistics*, *40*, 1689–1712.
 <https://doi.org/10.1007/s00180-024-01493-2>
 
-</div>
-
-<div id="ref-ipf2021expulsion" class="csl-entry">
-
 International Powerlifting Federation. (2021a, November 8). *IPF votes
 to expel USAPL*.
 <https://www.powerlifting.sport/about-ipf/news/news-for-epf/news-detail/ipf-votes-to-expel-usapl>
-
-</div>
-
-<div id="ref-ipf2021affiliate" class="csl-entry">
 
 International Powerlifting Federation. (2021b, November 9).
 *Powerlifting America approved as provisional member*.
 <https://www.powerlifting.sport/about-ipf/news/news-for-epf/news-detail/powerlifting-america-approved-as-provisional-member>
 
-</div>
-
-<div id="ref-ipf2026" class="csl-entry">
-
 International Powerlifting Federation. (2026). *IPF technical rule
 book*. <https://www.powerlifting.sport/rules/codes/info/technical-rules>
-
-</div>
-
-<div id="ref-jerdee2025" class="csl-entry">
 
 Jerdee, M., Kirkley, A., & Newman, M. (2025). Normalized mutual
 information is a biased measure for classification and community
 detection. *Nature Communications*, *16*, 11268.
 <https://doi.org/10.1038/s41467-025-66150-8>
 
-</div>
-
-<div id="ref-newman2003" class="csl-entry">
-
 Newman, M. E. J. (2003). Mixing patterns in networks. *Physical Review
 E*, *67*(2), 026126. <https://doi.org/10.1103/PhysRevE.67.026126>
-
-</div>
-
-<div id="ref-openai2026" class="csl-entry">
 
 OpenAI. (2026). *ChatGPT* \[Large language model\].
 <https://chatgpt.com/>
 
-</div>
-
-<div id="ref-openpowerlifting2026" class="csl-entry">
-
 OpenPowerlifting. (2026). *OpenPowerlifting dataset* (f93a530c) \[Data
 set\]. <https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html>
-
-</div>
-
-<div id="ref-traag2019" class="csl-entry">
 
 Traag, V. A., Waltman, L., & Eck, N. J. van. (2019). From Louvain to
 Leiden: Guaranteeing well-connected communities. *Scientific Reports*,
 *9*, 5233. <https://doi.org/10.1038/s41598-019-41695-z>
 
-</div>
-
-<div id="ref-usaplqualifying" class="csl-entry">
-
 USA Powerlifting. (n.d.). *National qualifying totals*.
 <https://www.usapowerlifting.com/national-qualifying-totals>
 
-</div>
-
-<div id="ref-usapl2021" class="csl-entry">
-
 USA Powerlifting. (2021, June 7). *Response to the IPF*.
 <https://www.usapowerlifting.com/wp-content/uploads/2021/06/Response-to-the-IPF-June-7-2021.pdf>
-
-</div>
-
-<div id="ref-vinh2010" class="csl-entry">
 
 Vinh, N. X., Epps, J., & Bailey, J. (2010). Information theoretic
 measures for clusterings comparison: Variants, properties, normalization
 and correction for chance. *Journal of Machine Learning Research*, *11*,
 2837–2854. <https://jmlr.org/papers/v11/vinh10a.html>
 
-</div>
-
-<div id="ref-wasche2017" class="csl-entry">
-
 Wäsche, H., Dickson, G., Woll, A., & Brandes, U. (2017). Social network
 analysis in sport research: An emerging paradigm. *European Journal for
 Sport and Society*, *14*(2), 138–165.
 <https://doi.org/10.1080/16138171.2017.1318198>
-
-</div>
-
-</div>
